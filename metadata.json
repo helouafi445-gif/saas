@@ -1,0 +1,6 @@
+{
+  "name": "Expert Digital",
+  "description": "SaaS de gestion pour l'agence Expert Digital : tableau de bord KPI, graphiques animés, CRUD personnels, clients, 4 packs de services, rapports et paramètres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
